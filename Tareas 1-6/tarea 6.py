@@ -2,3 +2,5 @@
 
 lista=[1, 2, 3, 4, 5]
 print(f"La lista al reves es: {lista[::-1]}")
+
+# Martu: Muy bien!! TODO (Si querés ir un poquito más allá): Investigar si existe un método que permita invertir la lista directamente, sin usar slicing... :)

@@ -3,3 +3,6 @@
 
 lista=[1, 2, 3, 4, 5, 6, 7]
 print(f"La lista, a partir del 3 es: {lista[2:]}")
+
+# Martu: Rehacer! La idea es que no se use un índice fijo, sino que se busque el elemento en la lista y se imprima (tome el slice) a partir de ahí.
+# Lo que armaste vos es lo que conocemos como hardcoding: si cambia el elemento o la posición, el código deja de funcionar.
