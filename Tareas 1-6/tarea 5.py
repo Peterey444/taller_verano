@@ -2,3 +2,5 @@
 
 texto="Me gusta jugar videojuegos"
 print(f"El texto separado es: {texto.split(" ")}")
+
+# Martu: Bien!!
