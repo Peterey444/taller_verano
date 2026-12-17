@@ -9,3 +9,5 @@ lista
 lista.reverse()
 
 print(f"Un ejemplo sin slices (Ver Codigo): {lista}")
+
+# Martu: Excelente!!!
