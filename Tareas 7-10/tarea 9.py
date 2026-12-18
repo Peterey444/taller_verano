@@ -19,3 +19,8 @@ if len(palabra1) > 6:
     print(f"{palabra1}: Válida")
 else:
     print(f"{palabra1}: Inválida")
+
+# Martu: Está bien pensado, pero hay un pequeñiiisimo detalle. El enunciado dice "6 o más caracteres", pero vos estás usando "mayor a 6"...
+# Otra cosa, no hace falta hacer varios bloques condicionales (mucha repetición de código). En lugar de hacer eso, te agrego un
+# TODO: Hacé una lista de palabras y pensá de qué manera podés hacer que todos sus elementos pasen por la condición de la consigna,
+# pensá de qué manera podrías iterar sobre la lista... :)
