@@ -12,3 +12,6 @@ lista=[10, 20, 30, 40, 50, 60, 70, 80, 90]
 inicio = lista.index(30)
 
 print(f"La lista, a partir de 30 es: {lista[slice(inicio, None)]}")
+
+# Martu: Está bien resuelto, pero no era necesario hacer la conversión a slice... Con tomar el 
+# índice y usarlo directamente en el slicing alcanza (lista[inicio:]).

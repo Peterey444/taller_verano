@@ -15,3 +15,5 @@ texto2="soy santiago"
 
 print(f"'SOY SANTIAGO'Está en mayus: {texto1.isupper()}")
 print(f"'soy santiago'Está en MINUSCULAS: {texto2.islower()}")
+
+# Martu: Perfecto!
