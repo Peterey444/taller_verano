@@ -20,3 +20,5 @@ for caracter in str(dato)[::-1]:
 
 print(f"El dato es: {dato}")
 print(f"El dato tiene {fceros} ceros al final")
+
+# Martu: Bien!!

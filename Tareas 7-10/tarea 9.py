@@ -32,3 +32,5 @@ for palabra in palabras:
         print(f"{palabra}: Válida")
     else:
         print(f"{palabra}: Inválida")
+
+# Martu: Excelente!

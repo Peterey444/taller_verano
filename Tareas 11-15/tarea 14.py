@@ -21,3 +21,6 @@ unosolo = len(sbasquet ^ stenis)
 print(f"Personas distintas: {distintas}")
 print(f"Personas en ambos: {ambos}")
 print(f"personas en uno: {unosolo}")
+
+# Martu: Bien!! Como TODO: Te propongo que pruebes resolver este ejercicio sin usar conjuntos, 
+# utilizando únicamente listas y bucles... :)

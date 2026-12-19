@@ -16,3 +16,5 @@ if condicion1 and condicion2 and condicion3:
     print(True)
 else:
     print(False)
+
+# Martu: Genial!
