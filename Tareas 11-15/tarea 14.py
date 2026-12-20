@@ -11,16 +11,23 @@
 basquet = ["Mateo", "Valentín", "Valentín", "Martina", "Sofía", "Lucas", "Camila", "Tomás"]
 tenis = ["Nicolás", "Lucía", "Julieta", "Sofía", "Lucas", "Camila", "Tomás"]
 
-sbasquet = set(basquet)
-stenis = set(tenis)
+l_dist = []
+for persona in basquet + tenis:
+    if persona not in l_dist:
+        l_dist.append(persona)
 
-distintas = len(sbasquet | stenis)
-ambos = len(sbasquet & stenis)
-unosolo = len(sbasquet ^ stenis)
+l_ambos = []
+for persona in basquet + tenis:
+    if persona in basquet and persona in tenis and persona not in l_ambos:
+        l_ambos.append(persona)
 
-print(f"Personas distintas: {distintas}")
-print(f"Personas en ambos: {ambos}")
-print(f"personas en uno: {unosolo}")
+l_unosolo = []
+for persona in l_dist:
+    if persona not in l_ambos:
+        l_unosolo.append(persona)
+print(f"Personas distintas: {len(l_dist)}")
+print(f"Personas en ambos: {len(l_ambos)}")
+print(f"personas en uno: {len(l_unosolo)}")
 
 # Martu: Bien!! Como TODO: Te propongo que pruebes resolver este ejercicio sin usar conjuntos, 
 # utilizando únicamente listas y bucles... :)
