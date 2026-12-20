@@ -21,3 +21,5 @@ print(f"La cadena reconstruida es: {''.join(rehecha)}")
 # llegar a ser bastante confuso... Creo que lo más valioso del ejercicio es que entiendas
 # que la asignación de elementos en la línea 16 funciona de manera simultánea (cosa que
 # podrías resolver con un bucle for).
+
+# Gonzalo: excelente resolución con el for.
