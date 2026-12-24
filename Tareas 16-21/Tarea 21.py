@@ -1,0 +1,30 @@
+# Un robot tiene tres sensores de distancia: uno frontal, uno izquierdo y uno derecho. 
+# Un obstáculo se considera cercano cuando está a menos de 20 cm.
+# Generar aleatoriamente para cada sensor un nro entre 1 y 40 (frontal, izquierdo, derecho).
+# Determinar qué acción debe realizar el robot según las siguientes reglas:
+# - Si no tiene un obstáculo cercano adelante, avanzar.
+# - Si tiene un obstáculo adelante y ambos lados tienen obstáculo, retroceder.
+# - Si tiene un obstáculo adelante y ambos lados están libres, girar hacia el lado que tenga mayor 
+# distancia. En caso de empate, girar a la derecha.
+# - Si tiene un obstáculo adelante y sólo uno de los lados está libre, girar hacia ese lado.
+# Ejemplo: frontal = 10 cm, izquierdo = 35 cm, derecho = 60 cm.
+# Resultado: "Girar a la derecha".
+# Esta acción se debe repetir 20 veces 
+# (que genere los nros aleatorios y que luego imprima hacia dónde va).
+import random
+import time
+
+for veces in range(20):
+    obstf = random.randint(1, 40)
+    obstl = random.randint(1, 40)
+    obstr = random.randint(1, 40)
+    if obstf > 20:
+        print("Avanzando...")
+    elif obstl > obstr and obstl > 20:
+        print("Girando a la izquierda...")
+    elif obstr >= obstl and obstr > 20:
+        print("Girando a la derecha...")
+    else:
+        print("Retrocediendo...")
+
+    time.sleep(1)
