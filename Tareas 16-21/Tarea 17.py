@@ -5,7 +5,9 @@
 # Resultado:
 # [-15, -15, 5, -25]
 
-Datos = [90, 55, 15, 75, 80, 45, 40, 50, 65, 20]
+Datos = [1, 2, 3]
 for dato in range(len(Datos)-1):
     dif = Datos[dato + 1] - Datos[dato]
     print(f"{dif:+}")
+
+# Martu: Está casi perfecto! Tendrías que armar una lista con las diferencias en lugar de imprimirlas directamente :).

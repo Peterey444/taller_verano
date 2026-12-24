@@ -20,3 +20,5 @@ while num_elegido != num:
         print("El número es mayor")
     else:
         print(f"¡¡¡Felicidades, hallaste el número secreto!!! Lo hiciste en: {intentos} intentos")
+
+# Martu: Genial!

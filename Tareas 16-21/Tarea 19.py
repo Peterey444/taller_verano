@@ -17,3 +17,5 @@ while dato != 1:
     elif par == False:
         dato = dato * 3 + 1
         print(dato, end = "-> ")
+
+# Martu: Casi perfecto, te falta agregar la cantidad de operaciones realizadas hasta llegar a 1 :)

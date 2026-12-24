@@ -18,6 +18,7 @@ for veces in range(20):
     obstf = random.randint(1, 40)
     obstl = random.randint(1, 40)
     obstr = random.randint(1, 40)
+    print(f"Frontal: {obstf} cm, Izquierdo: {obstl} cm, Derecho: {obstr} cm")
     if obstf > 20:
         print("Avanzando...")
     elif obstl > obstr and obstl > 20:
@@ -28,3 +29,5 @@ for veces in range(20):
         print("Retrocediendo...")
 
     time.sleep(1)
+
+# Martu: Excelente!!
