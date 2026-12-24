@@ -8,14 +8,18 @@
 # Cantidad de operaciones: 8
 import random
 dato = random.randint(2, 100)
+cantidad = 0
 print(dato, end = "-> ")
 while dato != 1:
     par = dato % 2 == 0
     if par == True:
         dato = dato // 2
+        cantidad += 1
         print(dato, end = "-> ")
     elif par == False:
         dato = dato * 3 + 1
+        cantidad += 1
         print(dato, end = "-> ")
-
+print(dato)
+print(f"La cantidad de operaciones realizadas fué: {cantidad}")
 # Martu: Casi perfecto, te falta agregar la cantidad de operaciones realizadas hasta llegar a 1 :)

@@ -5,21 +5,25 @@
 # - Forman un triángulo escaleno.
 # Recordar que cada lado debe ser menor que la suma de los otros dos y mayor que cero.
 
-dato1 = -3
-dato2 = -1
-dato3 = -1
+dato1 = 5
+dato2 = 4
+dato3 = 5
 
-if dato1 + dato2 > dato3 and dato1 + dato3 > dato2 and dato2 + dato3 > dato1:
-    if dato1 == dato2 == dato3:
+if dato1 > 0 and dato2 > 0 and dato3 > 0 and(dato1 + dato2 > dato3 and dato1 + dato3 > dato2 and dato2 + dato3 > dato1):
+    
+    lados = {dato1, dato2, dato3}
+    cant_dist = len(lados)
+    
+    if cant_dist == 1:
         print("Se puede hacer un triángulo equilátero")
 
-    elif dato1 == dato2 or dato1 == dato3 or dato2 == dato3:
+    elif cant_dist == 2:
         print("Se puede hacer un triángulo isóceles")
 
-    elif dato1 != dato2 != dato3:
+    else:
         print("Se puede hacer un triángulo escaleno")
     
-    else:
-        print("No se puede crear un triángulo")
+else:
+    print("No se puede crear un triángulo")
 
 # Martu: Muy bien!! Te invito a que investigues cómo resolver este ejercicio usando conjuntos!
