@@ -28,7 +28,7 @@
 palabras = ["playa", "sombrilla", "tiranosaurio"]
 
 for palabra in palabras:
-    if len(palabra) > 5:
+    if len(palabra) > 9:
         print(f"{palabra}: Válida")
     else:
         print(f"{palabra}: Inválida")
