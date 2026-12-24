@@ -31,3 +31,5 @@ print(f"personas en uno: {len(l_unosolo)}")
 
 # Martu: Bien!! Como TODO: Te propongo que pruebes resolver este ejercicio sin usar conjuntos, 
 # utilizando únicamente listas y bucles... :)
+
+# Gonzalo: magnífico!!!
