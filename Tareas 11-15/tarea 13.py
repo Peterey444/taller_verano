@@ -11,8 +11,9 @@ condicion1 = len(codigo) == 9
 condicion2 = codigo[:3] == codigo[-3:][::-1]
 centro = codigo[3:6]
 condicion3 = len(set(centro)) == 3
+condiciones = condicion1 + condicion2 + condicion3
 
-if condicion1 and condicion2 and condicion3:
+if condiciones:
     print(True)
 else:
     print(False)
