@@ -23,3 +23,5 @@ while dato != 1:
 print(dato)
 print(f"La cantidad de operaciones realizadas fué: {cantidad}")
 # Martu: Casi perfecto, te falta agregar la cantidad de operaciones realizadas hasta llegar a 1 :)
+
+# Martu: Muy bien!! Para no repetir cantidad += 1 en ambos casos, podrías ponerlo una sola vez fuera del if/else (puede ser antes o después).

@@ -5,9 +5,9 @@
 # - Forman un triángulo escaleno.
 # Recordar que cada lado debe ser menor que la suma de los otros dos y mayor que cero.
 
-dato1 = 5
+dato1 = 2
 dato2 = 4
-dato3 = 5
+dato3 = 4
 
 if dato1 > 0 and dato2 > 0 and dato3 > 0 and(dato1 + dato2 > dato3 and dato1 + dato3 > dato2 and dato2 + dato3 > dato1):
     
@@ -27,3 +27,5 @@ else:
     print("No se puede crear un triángulo")
 
 # Martu: Muy bien!! Te invito a que investigues cómo resolver este ejercicio usando conjuntos!
+
+# Martu: Excelente!! :)

@@ -14,3 +14,5 @@ for dato in range(len(Datos)-1):
 print(dif2)
 
 # Martu: Está casi perfecto! Tendrías que armar una lista con las diferencias en lugar de imprimirlas directamente :).
+
+# Martu: Excelente!
