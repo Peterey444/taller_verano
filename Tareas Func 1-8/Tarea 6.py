@@ -7,5 +7,7 @@ def cant_dig(cad):
             cont += 1
     return cont
 
-cade = "Falta poco para 2027"
+cade = "Falta poco para 027"
 print(f"La cantidad de digitos de '{cade}' es: {cant_dig(cade)}")
+
+# Martu: Perfecto!

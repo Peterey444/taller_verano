@@ -5,7 +5,7 @@ def mas_cerc(conj, obj):
     cerc = conj[0]
     men_dist = abs(conj[0] - obj)
 
-    for num in conj:
+    for num in conj: # NOTE (Martu): Como tu diferencia inicial es con el elemento 0, podrías empezar el bucle for desde el segundo elemento!
         if abs(num - obj) < men_dist:
             men_dist = abs(num - obj)
             cerc = num
@@ -13,3 +13,5 @@ def mas_cerc(conj, obj):
     return cerc
 nume = 15
 print (f"El número más cercano a {nume} es: {mas_cerc([4, 8, 13, 23, 30], nume)}")
+
+# Martu: Muy bien!!

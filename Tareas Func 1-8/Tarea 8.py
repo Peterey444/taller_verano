@@ -14,3 +14,5 @@ def seg_apar(c1, c2):
 
 print(seg_apar("Escala del disco", "sc"))
 print(seg_apar("Escala del disco", "del"))
+
+# Martu: Perfecto!

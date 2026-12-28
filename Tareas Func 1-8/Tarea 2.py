@@ -16,3 +16,5 @@ print("Evaluemos cuantos puntos hay antes de las palabras:")
 print(f"Palabra 1: {res1}")
 print(f"Palabra 2: {res2}")
 print(f"Palabra 3: {res3}")
+
+# Martu: Excelente! Una manera más sencilla de hacerlo, sería usar el método lstrip()... TODO!!

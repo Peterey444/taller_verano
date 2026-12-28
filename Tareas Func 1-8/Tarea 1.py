@@ -17,3 +17,5 @@ tex_par = "aire"
 
 print(div_gui(tex_imp))
 print(div_gui(tex_par))
+
+# Martu: Bien!!

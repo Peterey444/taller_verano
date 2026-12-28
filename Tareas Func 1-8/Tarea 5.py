@@ -5,3 +5,6 @@ def cad_rev(pal):
 
 cad = "Sensor de temperatura"
 print(cad_rev(cad))
+
+# Martu: Rehacer. El ejercicio pide invertir cada palabra, no la cadena entera. El orden de las palabras de la cadena tiene 
+# que mantenerse... :)

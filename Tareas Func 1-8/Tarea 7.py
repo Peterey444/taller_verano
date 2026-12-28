@@ -4,7 +4,7 @@
 # {"prod":"carne", "pre": 300}]->[{"prod":"pan", "pre": 100}, {"prod":"carne", "pre": 300}]
 
 def prod_caros(lis_prod, M):
-    ord = sorted(lis_prod, key=lambda item: item ["pre"], reverse=True)
+    ord = sorted(lis_prod, key=lambda item: item ["pre"], reverse=True) # NOTE (Martu): Muy importante que entiendas cómo funciona esto...
     return ord[:M]
 
 prod = [
@@ -16,3 +16,6 @@ prod = [
 ]
 print(f"Los productos son: {prod}")
 print(f"Los más caros son: {prod_caros(prod, 2)}")
+
+# Martu: Tu solución está bien, y me gusta muchísimo el uso de funciones lambda, pero me gustaría que rehagas el ejercicio
+# usando un bucle for y comparaciones, sin usar sorted ni lambda.

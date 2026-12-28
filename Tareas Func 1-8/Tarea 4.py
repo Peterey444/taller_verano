@@ -6,6 +6,8 @@ def cad_correc(cad):
         cad += "."
     return cad
 
-cadena_mal = "hola mundo"
+cadena_mal = "              hola                "
 print(f"{cadena_mal} está mal")
 print(f"{cad_correc(cadena_mal)} está bien")
+
+# Martu: Excelente!
