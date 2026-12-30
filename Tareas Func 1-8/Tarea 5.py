@@ -20,3 +20,5 @@ def cad_rev(cad):
 
 cadena = "Sensor de temperatura"
 print(cad_rev(cadena))
+
+# Martu: Perfecto!
