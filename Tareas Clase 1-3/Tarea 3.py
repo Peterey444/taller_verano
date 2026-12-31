@@ -17,3 +17,5 @@ c1 = Círculo(5)
 
 print(f"Perímetro: {c1.perim():.2f}")
 print(f"Área: {c1.area():.2f}")
+
+# Martu: Excelente!

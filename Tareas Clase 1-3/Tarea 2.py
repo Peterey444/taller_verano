@@ -36,3 +36,5 @@ while Jugador.hambre > 0:
         break
     else:
         print("Opción no válida.")
+
+# Martu: Rehacer. Este ejercicio debería estar conceptualmente anidado al anterior... :)
