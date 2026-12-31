@@ -21,4 +21,4 @@ print(f"¡¡¡Facu cumplió años!!! Ahora tiene {perro1.edad} años")
 perro1.felizCumple()
 print(f"¡¡¡Facu cumplió años!!! Ahora tiene {perro1.edad} años")
 
-# Martu: Bien!!
+# Martu: Bien!! Te faltó agregar un método que imprima todos los atributos del perro.
