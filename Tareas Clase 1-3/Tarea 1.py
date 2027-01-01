@@ -13,9 +13,12 @@ class Perro:
     def felizCumple(self):
         self.edad += 1
 
+    def imprimir_atributos(self):
+        print(f"Color: {self.col}, Nombre: {self.nom}, Raza: {self.raza}, Edad: {self.edad}")
+
 perro1 = Perro("Negro", "Facu", "Rottweiler", 0) # NOTE (Martu): Al ya poner edad = 0 en el constructor, podrías no pasar el argumento, porque
                                                     # ya tiene un valor por defecto.
-print(f"Datos del perro: Color: {perro1.col}, Nombre: {perro1.nom}, Raza: {perro1.raza}, Edad: {perro1.edad}")
+perro1.imprimir_atributos()
 perro1.felizCumple()
 print(f"¡¡¡Facu cumplió años!!! Ahora tiene {perro1.edad} años")
 perro1.felizCumple()
