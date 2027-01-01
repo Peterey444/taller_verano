@@ -26,6 +26,8 @@ class Perro:
         self.edad = edad
         self.vacunasRecibidas = vacunasRecibidas if vacunasRecibidas is not None else []
         self.vacunasObligatorias = ["rabia", "moquillo", "parvovirus"] # Este es de instancia
+        # BUG (Martu): Vacunas obligatorias debería ser de clase, ya que son estándares para todos los perroes, sin importar 
+        # su raza, color, edad, etc.
 
     def edadHumana(self):
         año_hum = 0
@@ -41,7 +43,8 @@ class Perro:
     def etapa(self):
         if self.edad < 1:
             return "un cachorro"
-        elif 1 <= self.edad <= 7:
+        elif 1 <= self.edad <= 7: # NOTE (Martu): Acá no hace falta preguntar si la edad es mayor o igual a 1, 
+            # porque ya lo cubrimos en el if anterior :).
             return "un adulto"
         else:
             return "mayor"
@@ -55,7 +58,7 @@ class Perro:
 
     def vacunar(self, vacuna):
         if vacuna not in self.vacunasRecibidas:
-            self.vacunasRecibidas.append(vacuna)
+            self.vacunasRecibidas.append(vacuna) # NOTE (Martu): Quizás estaría bueno el uso de los conjuntos, para no tener vacunas repetidas...
             return True
         return False
 
@@ -67,8 +70,12 @@ class Perro:
         print(f"Tiene {self.edad} años, en años humanos, {self.edadHumana()} y es {self.etapa()}")
         print(f"Tiene {self.vacunasRecibidas} vacunas y le faltan {self.vacFalt()}")
 
-perro1 = Perro("Dorado", "Max", "Golden Retriever", 2)
+perro1 = Perro("Dorado", "Max", "Golden Retriever", 0)
 perro1.mostrar()
 perro1.felizCumple()
 perro1.vacunar("moquillo")
 perro1.mostrar()
+
+# Martu: El ejercicio en líneas generales está bien, pero hay que pulir cosas. Primero, la edad de los perros DEBE empezar en 0, al
+# igual que las vacunas recibidas (por cómo estás creando la instancia de Perro, se cumple, pero podría no hacerlo). También, pensá 
+# qué ocurriría en caso de que las vacunas recibidas fueran un atributo de clase... :)

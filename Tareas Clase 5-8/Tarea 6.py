@@ -70,7 +70,7 @@ class Perro:
             return True
         return False
 
-    def jugarSolo(self):
+    def jugarSolo(self): # NOTE (Martu): Este método no se está usando, pero es bastante útil!!! Implementalo!
         if self.puedeJugar():
             self.energia = max(self.energia - 2, 0)
             self.hambre = min(self.hambre + 1, 5)
@@ -98,6 +98,7 @@ class Perro:
 
 
 def repartirComida(perros, porciones):
+    print(f"Repartiendo {porciones} porciones de comida entre los perros: {[p.nombre for p in perros]}...")
     while porciones > 0:
         mas_hambriento = None
         for p in perros:
@@ -107,11 +108,20 @@ def repartirComida(perros, porciones):
         if mas_hambriento is None:
             break
         mas_hambriento.alimentar(1)
+        print(f"{mas_hambriento.nombre} ha recibido 1 porción de comida.")
         porciones -= 1
     return porciones
 
 perro1 = Perro("Dorado", "Max", "Golden Retriever", 2)
 perro2 = Perro("Negro", "Toby", "Labrador", 1)
+
+perro_martu = Perro("Negro", "Rocco", "Schnauzer", 0)
+print(f"Perro Martu -> Energía: {perro_martu.energia}, Hambre: {perro_martu.hambre}")
+
+for i in range (2):
+    perro_martu.jugarSolo()
+
+print(f"Perro Martu -> Energía: {perro_martu.energia}, Hambre: {perro_martu.hambre}")
 
 perro1.mostrar()
 perro1.felizCumple()
@@ -119,10 +129,15 @@ perro1.vacunar("moquillo")
 
 print("¿Pudieron jugar?:", perro1.jugar(perro2))
 print("¿Juega consigo mismo?:", perro1.jugar(perro1))
-sobrante = repartirComida([perro1, perro2], 10)
+sobrante = repartirComida([perro1, perro2, perro_martu], 10)
 print("Porciones que sobraron:", sobrante)
+
+print(f"Perro Martu -> Energía: {perro_martu.energia}, Hambre: {perro_martu.hambre}")
+
 perro1.dormir()
 print(f"Después de dormir -> Energía: {perro1.energia}, Hambre: {perro1.hambre}")
 
 perro1 = Perro("Dorado", "Max", "Golden Retriever", 2)
 perro2 = Perro("Negro", "Toby", "Labrador", 1)
+
+# Martu: Muy bien!! Prestar atención a las pequeñas correcciones o sugerencias comentadas!! :)

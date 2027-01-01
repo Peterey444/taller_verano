@@ -80,3 +80,5 @@ ruta = [(6, 0), (10, 0), (3, 3)]
 
 print("¿Es seguro (6, 0)?:", esSeguro(6, 0, zonas_peligrosas))
 print("Primer punto peligroso:", caminoSeguro(ruta, zonas_peligrosas))
+
+# Martu: Excelente!!

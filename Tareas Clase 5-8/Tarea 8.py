@@ -25,7 +25,7 @@
 # r1.fuerzaMaxima=20?
 
 class RobotLucha:
-    fuerzaMaxima = 10
+    fuerzaMaxima = 10 # NOTE (Martu): Muy bien que creaste los atributos de clase para los valores constantes!!!
     bonus = 3
     ventajas = {
         "fuego": "planta",
@@ -36,7 +36,7 @@ class RobotLucha:
     def __init__(self, nombre, tipo, fuerza):
         self.nombre = nombre
         self.tipo = tipo
-        if fuerza < 1:
+        if fuerza < 1: # NOTE (Martu): Bien!! Yo pondría un método que ya automatize la validación, para no repetir código...
             self.fuerza = 1
         elif fuerza > self.fuerzaMaxima:
             self.fuerza = self.fuerzaMaxima
@@ -47,7 +47,9 @@ class RobotLucha:
 
     def agregarFuerza(self, valor):
         if self.vivo:
-            self.fuerza = min(self.fuerza + valor, self.fuerzaMaxima)
+            self.fuerza = min(self.fuerza + valor, self.fuerzaMaxima) # BUG (Martu): ¿Qué pasa si el valor es negativo? Podría bajar la 
+            # fuerza por debajo de 1... Quizás te convenga tener un método que te mantenga el valor que le pases como argumento dentro de 
+            # los márgenes que vos decidas!
 
     def poder(self, otroRobot):
         if self.ventajas.get(self.tipo) == otroRobot.tipo:
@@ -104,3 +106,6 @@ if campeon:
     print(f"Campeón: {campeon.nombre} | Fuerza restante: {campeon.fuerza} | Victorias: {campeon.victorias}")
 else:
     print("No quedó ningún robot en pie.")
+
+
+# Martu: Genial!! Mirar comentarios y agregar reflexión... :)

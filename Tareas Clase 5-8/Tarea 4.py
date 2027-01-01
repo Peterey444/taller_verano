@@ -13,7 +13,7 @@
 # En los ejercicios siguientes, si viene bien alguno anterior, copiar el código pero hacerlo en un .py nuevo con 
 # el nro de ejercicio de Clases.
 
-class robotLucha:
+class robotLucha: # NOTE (Martu): Agregale una mayúscula al nombre de la clase!
     def __init__(self, fuerza):
         self.fuerza = fuerza
         self.vivo = True
@@ -45,3 +45,5 @@ rob3.agregarFuerza(3)
 print(f"El Robot 3 aumenta su fuerza, ahora tiene {rob3.fuerza}")
 print(f"Pelea entre el Robot 1 y el Robot 3: {rob1.luchar(rob3)}, el Robot 1 sigue en pie? {rob1.vivo}")
 print(f"¡¡¡El Robot 3 gana con {rob3.fuerza} fuerza restante!!!")
+
+# Martu: Bien!! Podrías también hacer que, en caso de perder, también disminuya su fuerza en la cantidad de fuerza del otro robot.
